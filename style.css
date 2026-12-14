@@ -311,3 +311,71 @@ a:focus-visible {
     line-height: 1.6;
     margin-bottom: 20px;
 }
+
+
+/* ========================================
+   Assignment 03 - Mobile Responsiveness
+======================================== */
+
+@media screen and (max-width: 767px) {
+
+    header .wp-block-group {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    header .wp-block-image img {
+        width: 180px !important;
+        max-width: 100%;
+        height: auto !important;
+    }
+
+    header .wp-block-group.is-layout-flex {
+        flex-wrap: wrap;
+        gap: 12px !important;
+        padding: 12px !important;
+    }
+
+    header .wp-block-buttons {
+        width: 100%;
+        justify-content: center;
+    }
+
+    header .wp-block-button__link {
+        padding: 12px 24px;
+        white-space: nowrap;
+        font-size: 14px;
+    }
+
+    header p {
+        font-size: 12px;
+        text-align: center;
+    }
+
+    main {
+        max-width: 100%;
+        box-sizing: border-box;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    main .wp-block-columns {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    main .wp-block-column {
+        min-width: 0;
+    }
+
+    main h1 {
+        font-size: 36px !important;
+        line-height: 1.15;
+        overflow-wrap: break-word;
+    }
+
+    main img {
+        max-width: 100%;
+        height: auto;
+    }
+}
