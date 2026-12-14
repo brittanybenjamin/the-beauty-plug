@@ -3,7 +3,8 @@
 	"version": 3,
 	"settings": {
 		"layout": {
-			"contentSize": "1200px"
+			"contentSize": "1200px",
+			"wideSize": "1440px"
 		},
 		"typography": {
 			"fontFamilies": [
@@ -273,6 +274,7 @@
 		"color": {
 			"background": "#f1ddd4"
 		},
+		"css": "\n",
 		"elements": {
 			"button": {
 				"typography": {
@@ -299,6 +301,15 @@
 					"fontWeight": "900",
 					"lineHeight": "1.2"
 				}
+			}
+		},
+		"spacing": {
+			"blockGap": "24px",
+			"padding": {
+				"bottom": "0px",
+				"left": "24px",
+				"right": "24px",
+				"top": "0px"
 			}
 		},
 		"typography": {
